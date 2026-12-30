@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "canonicalIdentity": {
+    "name": "USDŦ",
+    "symbol": "USDŦ"
+  },
+  "onChainIdentity": {
+    "name": "UDST",
+    "symbol": "UDST"
+  },
+  "chain": {
+    "name": "TRON",
+    "standard": "TRC-20",
+    "caip2": "tron:728126428"
+  },
+  "contract": {
+    "address": "TTK7X8QMZgHdFQSL4gCyEA9uANvTC1Cgeu",
+    "decimals": 6
+  },
+  "description": "USDŦ is a TRON-based TRC-20 token.",
+  "marketReferences": [
+    {
+      "kind": "dex_pool",
+      "chain": "TRON",
+      "dex": "SunSwap V2",
+      "poolAddress": "TTGqX1htcrhKNQ1kcNTurwyzJAagpAqMty",
+      "baseAssetContract": "TTK7X8QMZgHdFQSL4gCyEA9uANvTC1Cgeu",
+      "quoteAssetContract": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+      "geckoTerminalUrl": "https://www.geckoterminal.com/tron/pools/TTGqX1htcrhKNQ1kcNTurwyzJAagpAqMty"
+    }
+  ]
+}
