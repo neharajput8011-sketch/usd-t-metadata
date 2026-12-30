@@ -1,0 +1,15 @@
+{
+  "network": "TRON",
+  "token_name": "USDŦ",
+  "token_symbol": "USDŦ",
+  "onchain_symbol": "UDST",
+  "contract_address": "TTK7X8QMZgHdFQSL4gCyEA9uANvTC1Cgeu",
+  "decimals": 6,
+  "pool_address": "TTGqX1htcrhKNQ1kcNTurwyzJAagpAqMty",
+  "pool_name": "UDST / USDT",
+  "price_usd": "1.10919821080315",
+  "liquidity_usd": "62.704",
+  "volume_24h_usd": "0.0",
+  "price_change_24h": "0",
+  "updated_at": "2026-12-30T11:47:30Z"
+}
